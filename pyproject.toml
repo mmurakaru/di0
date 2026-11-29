@@ -16,7 +16,7 @@ classifiers = [
     "Topic :: Software Development :: Libraries :: Python Modules",
 ]
 dependencies = [
-    "sqlglot>=30.34.0",
+    "sqlglot>=30.35.0",
     "pyyaml>=6.0.4",
     "duckdb>=2.0.1",
 ]
@@ -26,7 +26,7 @@ di0 = "di0.cli:main"
 
 [project.optional-dependencies]
 classify = [
-    "typesafe-sdk>=0.7.5",
+    "typesafe-sdk>=0.7.6",
 ]
 
 [dependency-groups]
@@ -34,7 +34,7 @@ dev = [
     "pytest>=9.2.0",
     "ruff>=0.17.6",
     "sqlfluff>=4.5.0",
-    "typesafe-sdk>=0.7.5",
+    "typesafe-sdk>=0.7.6",
 ]
 
 [build-system]

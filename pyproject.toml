@@ -1,6 +1,6 @@
 [project]
 name = "di0"
-version = "0.1.0rc1"
+version = "0.1.0rc2"
 description = "data independence, zero hard-coded references - a thin, break-safe analytics wrapper"
 readme = "README.md"
 requires-python = ">=3.11"
@@ -16,7 +16,7 @@ classifiers = [
     "Topic :: Software Development :: Libraries :: Python Modules",
 ]
 dependencies = [
-    "sqlglot>=30.35.0",
+    "sqlglot>=30.38.0",
     "pyyaml>=6.0.4",
     "duckdb>=2.0.1",
 ]
@@ -33,7 +33,7 @@ classify = [
 dev = [
     "pytest>=9.2.0",
     "ruff>=0.17.6",
-    "sqlfluff>=4.5.0",
+    "sqlfluff>=4.6.0",
     "typesafe-sdk>=0.7.6",
 ]
 
